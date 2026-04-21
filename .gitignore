@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+*.log
+*.tar.gz
+*.whl
+biblio_env/
+.env
